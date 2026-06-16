@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit configurations
+.streamlit/
+secrets.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Large weights and downloaded models
+*.bin
+*.pt
+*.pth
+*.h5
+*.ckpt
+model_cache/
