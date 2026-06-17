@@ -15,6 +15,14 @@ A modern, production-grade deep learning application built with **Python**, **St
 
 ---
 
+## 🚀 Live Demo
+
+Try the deployed application:
+
+👉 https://huggingface.co/spaces/PADMASREE69/VisionCaptionAI
+
+No installation required. Upload an image and generate captions instantly.
+
 ## 🏗️ System Pipeline Architecture
 
 ```mermaid
